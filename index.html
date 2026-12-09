@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d9edf2">
+  <meta name="description" content="数字に人が抱くイメージと、不安が生まれる場面を集めた不思議な観察辞典。">
+  <title>数字の気配 — 観察ノートと辞典</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="数字の気配 トップ">
+        <span class="wordmark-mark" aria-hidden="true">∴</span>
+        <span>数字の気配</span>
+      </a>
+      <span class="header-note">不思議な数字事典 / VOLUME 01</span>
+      <a class="about-link" href="#how-to-read">このアーカイブについて <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>FIELD NOTES / 01 — 09</p>
+          <h1 id="page-title">人はなぜ数字に<br>イメージをもち、<br><span>どのような場面で不安と感じる？</span></h1>
+          <p class="hero-description">数字そのものではなく、数字が置かれた場所、聞こえ方、使われ方を観察する。<br class="desktop-only">文化の記憶と日常の小さな引っかかりを、9つの数字からたどります。</p>
+        </div>
+        <aside class="hero-index" aria-label="収録内容">
+          <div class="index-figure"><span id="hero-total">72</span><i>entries</i></div>
+          <div class="index-rule"></div>
+          <p>01—09<br>数字の観察録</p>
+          <span class="index-stamp">提供データ</span>
+        </aside>
+      </section>
+
+      <section class="index-section" aria-labelledby="number-heading">
+        <div class="section-heading compact-heading">
+          <div><span class="section-kicker">CONTENTS / 目次</span><h2 id="number-heading">数字から探す</h2></div>
+          <p id="index-note">章を選び、数字の気配を読み進める。</p>
+        </div>
+        <nav class="view-switch" id="view-switch" aria-label="一覧の視点">
+          <button class="view-choice is-active" type="button" data-view="number" aria-pressed="true"><span>01</span>数字</button>
+          <button class="view-choice" type="button" data-view="category" aria-pressed="false"><span>02</span>分類</button>
+          <button class="view-choice" type="button" data-view="status" aria-pressed="false"><span>03</span>ライフサイクル</button>
+        </nav>
+        <div class="number-panel" id="number-panel">
+          <nav class="number-nav" id="number-nav" aria-label="数字で絞り込む">
+            <button class="number-choice is-active" type="button" data-number="all" aria-pressed="true">全章</button>
+            <button class="number-choice" type="button" data-number="1" aria-pressed="false"><span>01</span></button>
+            <button class="number-choice" type="button" data-number="2" aria-pressed="false"><span>02</span></button>
+            <button class="number-choice" type="button" data-number="3" aria-pressed="false"><span>03</span></button>
+            <button class="number-choice" type="button" data-number="4" aria-pressed="false"><span>04</span></button>
+            <button class="number-choice" type="button" data-number="5" aria-pressed="false"><span>05</span></button>
+            <button class="number-choice" type="button" data-number="6" aria-pressed="false"><span>06</span></button>
+            <button class="number-choice" type="button" data-number="7" aria-pressed="false"><span>07</span></button>
+            <button class="number-choice" type="button" data-number="8" aria-pressed="false"><span>08</span></button>
+            <button class="number-choice" type="button" data-number="9" aria-pressed="false"><span>09</span></button>
+          </nav>
+        </div>
+        <div class="facet-panel" id="facet-panel" hidden>
+          <p class="facet-guidance" id="facet-guidance"></p>
+          <div class="facet-index" id="facet-index"></div>
+          <div class="facet-tag-row" id="facet-tag-row"></div>
+        </div>
+      </section>
+
+      <section class="archive-section" aria-labelledby="archive-heading">
+        <div class="section-heading archive-title-row">
+          <div><span class="section-kicker">THE COLLECTION</span><h2 id="archive-heading">資料アーカイブ</h2></div>
+          <span class="result-count" id="result-count" aria-live="polite">72 件</span>
+        </div>
+
+        <form class="filter-panel" id="filter-form">
+          <label class="search-box">
+            <span class="sr-only">キーワードを検索</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.3 4.3"></path></svg>
+            <input id="search-input" type="search" placeholder="言葉、場面、キーワードから探す" autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <label class="select-filter"><span>分類</span><select id="category-filter"><option value="">すべての分類</option></select></label>
+          <label class="select-filter"><span>ジャンル</span><select id="genre-filter"><option value="">すべてのジャンル</option></select></label>
+          <label class="select-filter"><span>時間軸</span><select id="status-filter"><option value="">すべての時間軸</option></select></label>
+          <button class="reset-button" id="reset-filters" type="button">条件をクリア <span aria-hidden="true">↺</span></button>
+        </form>
+
+        <div class="active-filter-row" id="active-filter-row" hidden></div>
+        <div class="reading-head" id="reading-head" aria-live="polite">
+          <span id="reading-chapter">序章　数字の観察録</span>
+          <span class="reading-folio" id="reading-folio">01—06 / 72</span>
+        </div>
+        <div class="entries-grid" id="entries-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-glyph">∅</span>
+          <h3>見つかりませんでした</h3>
+          <p>言葉を変えるか、絞り込み条件をゆるめてみてください。</p>
+          <button class="text-button" id="empty-reset" type="button">すべての資料を見る <span>→</span></button>
+        </div>
+        <nav class="page-turner" id="page-turner" aria-label="ページ移動">
+          <button class="page-turn page-prev" id="page-prev" type="button" disabled><span aria-hidden="true">←</span><span>前のページ</span></button>
+          <span class="page-number" id="page-number">— 01 —</span>
+          <button class="page-turn page-next" id="page-next" type="button"><span>次のページ</span><span aria-hidden="true">→</span></button>
+        </nav>
+      </section>
+
+      <section class="closing-note" id="how-to-read">
+        <div class="closing-symbol" aria-hidden="true">※</div>
+        <div>
+          <p class="section-kicker">READING NOTE</p>
+          <h2>意味は、数字の外側にもある。</h2>
+          <p>資料の語釈・場面・出典は提供データの内容です。イラストは各事例の語句や場面をもとに組み立てた生成SVGで、実際の写真や記録画像ではありません。出典と記述の一致や妥当性は独立検証していません。個人的な感覚をすべての人に当てはまる性質として扱わないための観察ノートです。</p>
+        </div>
+        <div class="closing-meta">ARCHIVE<br>2026</div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true">∴</span><span>数字の気配</span></a><span>OBSERVING NUMBERS, GENTLY.</span><a href="#top">ページ上部へ ↑</a></footer>
+  </div>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="dialog-topline"><span class="dialog-id" id="detail-id"></span><button class="dialog-close" id="dialog-close" type="button" aria-label="詳細を閉じる">閉じる <span>×</span></button></div>
+    <div class="detail-content" id="detail-content"></div>
+  </dialog>
+
+  <script src="archive_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
