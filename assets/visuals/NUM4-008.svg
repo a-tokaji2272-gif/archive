@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM4-008 — 4時44分の生成イラスト</title>
+  <desc id="desc">図版メモ：ふと夜中に目が覚めてスマホやデジタル時計を見た瞬間「4:44」と表示されていると、都市伝説の「死の刻」が想起され、部屋の暗がりに何かが潜んでいるような鳥肌立つ恐怖を感じる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="168" cy="274" r="2.1" fill="#59747c" opacity=".13"/><circle cx="305" cy="153" r="1.2" fill="#59747c" opacity=".13"/><circle cx="442" cy="832" r="1.2" fill="#59747c" opacity=".13"/><circle cx="579" cy="711" r="1.2" fill="#59747c" opacity=".13"/><circle cx="716" cy="590" r="1.2" fill="#59747c" opacity=".13"/><circle cx="853" cy="469" r="2.1" fill="#59747c" opacity=".13"/><circle cx="990" cy="348" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1127" cy="227" r="1.2" fill="#59747c" opacity=".13"/><circle cx="144" cy="106" r="1.2" fill="#59747c" opacity=".13"/><circle cx="281" cy="785" r="1.2" fill="#59747c" opacity=".13"/><circle cx="418" cy="664" r="2.1" fill="#59747c" opacity=".13"/><circle cx="555" cy="543" r="1.2" fill="#59747c" opacity=".13"/><circle cx="692" cy="422" r="1.2" fill="#59747c" opacity=".13"/><circle cx="829" cy="301" r="1.2" fill="#59747c" opacity=".13"/><circle cx="966" cy="180" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1103" cy="59" r="2.1" fill="#59747c" opacity=".13"/><circle cx="120" cy="738" r="1.2" fill="#59747c" opacity=".13"/><circle cx="257" cy="617" r="1.2" fill="#59747c" opacity=".13"/><circle cx="394" cy="496" r="1.2" fill="#59747c" opacity=".13"/><circle cx="531" cy="375" r="1.2" fill="#59747c" opacity=".13"/><circle cx="668" cy="254" r="2.1" fill="#59747c" opacity=".13"/><circle cx="805" cy="133" r="1.2" fill="#59747c" opacity=".13"/><circle cx="942" cy="812" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1079" cy="691" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM4-008</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 04</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / PHONE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">4時44分</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="614" cy="705" rx="312" ry="48" fill="#9dbbc2" opacity=".62"/>
+    <rect x="426" y="160" width="354" height="590" rx="57" fill="#1b2b31"/>
+    <rect x="444" y="180" width="318" height="550" rx="40" fill="#e2f1f4"/>
+    <rect x="548" y="197" width="112" height="12" rx="6" fill="#4c7f90"/>
+    <path d="M480 278h194q24 0 24 24v49H480z" fill="#eef8fa"/><circle cx="507" cy="307" r="13" fill="#4c7f90"/><path d="M533 299h119M533 316h92" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M490 384h179q25 0 25 25v55H490z" fill="#cfe7ec"/><path d="M519 409h128M519 428h100" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M480 499h194q24 0 24 24v52H480z" fill="#eef8fa"/><path d="M510 524h134M510 543h111" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="715" cy="267" r="31" fill="#6a9eac"/><text x="715" y="279" text-anchor="middle" fill="#eef8fa" font-size="32" font-family="monospace">4</text>
+    <text x="252" y="353" fill="#4c7f90" font-size="100" font-family="serif">4</text><path d="M286 380h100" stroke="#4c7f90" stroke-width="2"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 04 — 09</text>
+</svg>

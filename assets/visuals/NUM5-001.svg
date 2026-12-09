@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM5-001 — 五里霧中の生成イラスト</title>
+  <desc id="desc">図版メモ：プロジェクトのトラブルや人生設計で「五里霧中」に陥ると、どの方向へ進んでも正解か不正解か分からず、足元すらおぼつかない判断停止のパニックと焦燥感に苛まれる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="116" cy="758" r="2.1" fill="#59747c" opacity=".13"/><circle cx="253" cy="265" r="1.2" fill="#59747c" opacity=".13"/><circle cx="390" cy="572" r="1.2" fill="#59747c" opacity=".13"/><circle cx="527" cy="79" r="1.2" fill="#59747c" opacity=".13"/><circle cx="664" cy="386" r="1.2" fill="#59747c" opacity=".13"/><circle cx="801" cy="693" r="2.1" fill="#59747c" opacity=".13"/><circle cx="938" cy="200" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1075" cy="507" r="1.2" fill="#59747c" opacity=".13"/><circle cx="92" cy="814" r="1.2" fill="#59747c" opacity=".13"/><circle cx="229" cy="321" r="1.2" fill="#59747c" opacity=".13"/><circle cx="366" cy="628" r="2.1" fill="#59747c" opacity=".13"/><circle cx="503" cy="135" r="1.2" fill="#59747c" opacity=".13"/><circle cx="640" cy="442" r="1.2" fill="#59747c" opacity=".13"/><circle cx="777" cy="749" r="1.2" fill="#59747c" opacity=".13"/><circle cx="914" cy="256" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1051" cy="563" r="2.1" fill="#59747c" opacity=".13"/><circle cx="68" cy="70" r="1.2" fill="#59747c" opacity=".13"/><circle cx="205" cy="377" r="1.2" fill="#59747c" opacity=".13"/><circle cx="342" cy="684" r="1.2" fill="#59747c" opacity=".13"/><circle cx="479" cy="191" r="1.2" fill="#59747c" opacity=".13"/><circle cx="616" cy="498" r="2.1" fill="#59747c" opacity=".13"/><circle cx="753" cy="805" r="1.2" fill="#59747c" opacity=".13"/><circle cx="890" cy="312" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1027" cy="619" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM5-001</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 05</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / PROGRESS</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">五里霧中</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="708" rx="353" ry="48" fill="#9dbbc2" opacity=".63"/>
+    <rect x="275" y="319" width="650" height="259" rx="18" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <circle cx="325" cy="370" r="9" fill="#6a9eac"/><circle cx="356" cy="370" r="9" fill="#9dbbc2"/><circle cx="387" cy="370" r="9" fill="#9dbbc2"/>
+    <path d="M333 427h515" stroke="#9dbbc2" stroke-width="31" stroke-linecap="round"/>
+    <path d="M333 427h258" stroke="#4c7f90" stroke-width="31" stroke-linecap="round"/>
+    <circle cx="333" cy="427" r="16" fill="#4c7f90"/><path d="M345 534h245" stroke="#bfdde3" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="535" text-anchor="middle" fill="#4c7f90" font-size="61" font-family="monospace">5 / 10</text>
+    <path d="M469 622h281" stroke="#6a9eac" stroke-width="2" stroke-dasharray="5 10"/><circle cx="746" cy="622" r="9" fill="#6a9eac"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 05 — 09</text>
+</svg>

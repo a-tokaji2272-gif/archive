@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM2-005 — 2択の生成イラスト</title>
+  <desc id="desc">図版メモ：人生の岐路や業務上の判断で「AかBかの2択」を迫られた際、選ばなかった選択肢への未練（機会損失）や「間違った方を選んだら取り返しがつかない」という過度な責任感が決断麻痺を引き起こす。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="1013" cy="89" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1150" cy="173" r="1.2" fill="#59747c" opacity=".13"/><circle cx="167" cy="257" r="1.2" fill="#59747c" opacity=".13"/><circle cx="304" cy="341" r="1.2" fill="#59747c" opacity=".13"/><circle cx="441" cy="425" r="1.2" fill="#59747c" opacity=".13"/><circle cx="578" cy="509" r="2.1" fill="#59747c" opacity=".13"/><circle cx="715" cy="593" r="1.2" fill="#59747c" opacity=".13"/><circle cx="852" cy="677" r="1.2" fill="#59747c" opacity=".13"/><circle cx="989" cy="761" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1126" cy="845" r="1.2" fill="#59747c" opacity=".13"/><circle cx="143" cy="129" r="2.1" fill="#59747c" opacity=".13"/><circle cx="280" cy="213" r="1.2" fill="#59747c" opacity=".13"/><circle cx="417" cy="297" r="1.2" fill="#59747c" opacity=".13"/><circle cx="554" cy="381" r="1.2" fill="#59747c" opacity=".13"/><circle cx="691" cy="465" r="1.2" fill="#59747c" opacity=".13"/><circle cx="828" cy="549" r="2.1" fill="#59747c" opacity=".13"/><circle cx="965" cy="633" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1102" cy="717" r="1.2" fill="#59747c" opacity=".13"/><circle cx="119" cy="801" r="1.2" fill="#59747c" opacity=".13"/><circle cx="256" cy="85" r="1.2" fill="#59747c" opacity=".13"/><circle cx="393" cy="169" r="2.1" fill="#59747c" opacity=".13"/><circle cx="530" cy="253" r="1.2" fill="#59747c" opacity=".13"/><circle cx="667" cy="337" r="1.2" fill="#59747c" opacity=".13"/><circle cx="804" cy="421" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM2-005</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 02</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / STUDY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">2択</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="608" cy="712" rx="360" ry="47" fill="#9dbbc2" opacity=".62"/>
+    <path d="M248 225q184-52 361 25v432q-176-74-361-20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250q178-75 358-25v437q-185-53-358 20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250v432" stroke="#bfdde3" stroke-width="4"/>
+    <path d="M292 322q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 381q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 440q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 499q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 558q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/>
+    <text x="424" y="480" text-anchor="middle" fill="#4c7f90" font-size="100" font-family="serif">2</text>
+    <path d="M359 533h131" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="491" cy="533" r="11" fill="#6a9eac"/>
+    <path d="M780 337v266m-12-14 12 14 12-14" fill="none" stroke="#4c7f90" stroke-width="5"/><text x="753" y="644" fill="#4c7f90" font-size="24" font-family="monospace">?</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 02 — 09</text>
+</svg>

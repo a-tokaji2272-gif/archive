@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM9-006 — 九九の9の段の生成イラスト</title>
+  <desc id="desc">図版メモ：九九の暗記テストで「9の段」まで到達した際、頭のスタミナが切れて「9×7」と「9×8」の答えが混ざり、最後で不合格になって最初からやり直させられる絶望感を味わう。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="941" cy="353" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1078" cy="525" r="1.2" fill="#59747c" opacity=".13"/><circle cx="95" cy="697" r="1.2" fill="#59747c" opacity=".13"/><circle cx="232" cy="69" r="1.2" fill="#59747c" opacity=".13"/><circle cx="369" cy="241" r="1.2" fill="#59747c" opacity=".13"/><circle cx="506" cy="413" r="2.1" fill="#59747c" opacity=".13"/><circle cx="643" cy="585" r="1.2" fill="#59747c" opacity=".13"/><circle cx="780" cy="757" r="1.2" fill="#59747c" opacity=".13"/><circle cx="917" cy="129" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1054" cy="301" r="1.2" fill="#59747c" opacity=".13"/><circle cx="71" cy="473" r="2.1" fill="#59747c" opacity=".13"/><circle cx="208" cy="645" r="1.2" fill="#59747c" opacity=".13"/><circle cx="345" cy="817" r="1.2" fill="#59747c" opacity=".13"/><circle cx="482" cy="189" r="1.2" fill="#59747c" opacity=".13"/><circle cx="619" cy="361" r="1.2" fill="#59747c" opacity=".13"/><circle cx="756" cy="533" r="2.1" fill="#59747c" opacity=".13"/><circle cx="893" cy="705" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1030" cy="77" r="1.2" fill="#59747c" opacity=".13"/><circle cx="47" cy="249" r="1.2" fill="#59747c" opacity=".13"/><circle cx="184" cy="421" r="1.2" fill="#59747c" opacity=".13"/><circle cx="321" cy="593" r="2.1" fill="#59747c" opacity=".13"/><circle cx="458" cy="765" r="1.2" fill="#59747c" opacity=".13"/><circle cx="595" cy="137" r="1.2" fill="#59747c" opacity=".13"/><circle cx="732" cy="309" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM9-006</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 09</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / STUDY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">九九の9の段</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="608" cy="712" rx="360" ry="47" fill="#9dbbc2" opacity=".62"/>
+    <path d="M248 225q184-52 361 25v432q-176-74-361-20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250q178-75 358-25v437q-185-53-358 20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250v432" stroke="#bfdde3" stroke-width="4"/>
+    <path d="M292 322q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 381q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 440q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 499q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 558q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/>
+    <text x="424" y="480" text-anchor="middle" fill="#4c7f90" font-size="100" font-family="serif">9</text>
+    <path d="M359 533h131" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="491" cy="533" r="11" fill="#6a9eac"/>
+    <path d="M780 337v266m-12-14 12 14 12-14" fill="none" stroke="#4c7f90" stroke-width="5"/><text x="753" y="644" fill="#4c7f90" font-size="24" font-family="monospace">?</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 09 — 09</text>
+</svg>

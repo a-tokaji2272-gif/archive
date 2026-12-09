@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM5-005 — 5段階評価の「3」の生成イラスト</title>
+  <desc id="desc">図版メモ：通知表や人事考課で「3」を並べられた際、「可もなく不可もない無難な人間」「取り柄がない」と社会的に宣告されたような空虚感と、競争から脱落する不安を感じる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="40" cy="530" r="2.1" fill="#59747c" opacity=".13"/><circle cx="177" cy="761" r="1.2" fill="#59747c" opacity=".13"/><circle cx="314" cy="192" r="1.2" fill="#59747c" opacity=".13"/><circle cx="451" cy="423" r="1.2" fill="#59747c" opacity=".13"/><circle cx="588" cy="654" r="1.2" fill="#59747c" opacity=".13"/><circle cx="725" cy="85" r="2.1" fill="#59747c" opacity=".13"/><circle cx="862" cy="316" r="1.2" fill="#59747c" opacity=".13"/><circle cx="999" cy="547" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1136" cy="778" r="1.2" fill="#59747c" opacity=".13"/><circle cx="153" cy="209" r="1.2" fill="#59747c" opacity=".13"/><circle cx="290" cy="440" r="2.1" fill="#59747c" opacity=".13"/><circle cx="427" cy="671" r="1.2" fill="#59747c" opacity=".13"/><circle cx="564" cy="102" r="1.2" fill="#59747c" opacity=".13"/><circle cx="701" cy="333" r="1.2" fill="#59747c" opacity=".13"/><circle cx="838" cy="564" r="1.2" fill="#59747c" opacity=".13"/><circle cx="975" cy="795" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1112" cy="226" r="1.2" fill="#59747c" opacity=".13"/><circle cx="129" cy="457" r="1.2" fill="#59747c" opacity=".13"/><circle cx="266" cy="688" r="1.2" fill="#59747c" opacity=".13"/><circle cx="403" cy="119" r="1.2" fill="#59747c" opacity=".13"/><circle cx="540" cy="350" r="2.1" fill="#59747c" opacity=".13"/><circle cx="677" cy="581" r="1.2" fill="#59747c" opacity=".13"/><circle cx="814" cy="812" r="1.2" fill="#59747c" opacity=".13"/><circle cx="951" cy="243" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM5-005</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 05</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / PHONE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">5段階評価の「3」</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="614" cy="705" rx="312" ry="48" fill="#9dbbc2" opacity=".62"/>
+    <rect x="426" y="160" width="354" height="590" rx="57" fill="#1b2b31"/>
+    <rect x="444" y="180" width="318" height="550" rx="40" fill="#e2f1f4"/>
+    <rect x="548" y="197" width="112" height="12" rx="6" fill="#4c7f90"/>
+    <path d="M480 278h194q24 0 24 24v49H480z" fill="#eef8fa"/><circle cx="507" cy="307" r="13" fill="#4c7f90"/><path d="M533 299h119M533 316h92" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M490 384h179q25 0 25 25v55H490z" fill="#cfe7ec"/><path d="M519 409h128M519 428h100" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <path d="M480 499h194q24 0 24 24v52H480z" fill="#eef8fa"/><path d="M510 524h134M510 543h111" stroke="#bfdde3" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="715" cy="267" r="31" fill="#6a9eac"/><text x="715" y="279" text-anchor="middle" fill="#eef8fa" font-size="32" font-family="monospace">5</text>
+    <text x="252" y="353" fill="#4c7f90" font-size="100" font-family="serif">5</text><path d="M286 380h100" stroke="#4c7f90" stroke-width="2"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 05 — 09</text>
+</svg>

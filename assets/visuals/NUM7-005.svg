@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM7-005 — 1/7の生成イラスト</title>
+  <desc id="desc">図版メモ：1を7で割った際に「0.142857142857...」と同じ数字の並びが無限にループする現象を目の当たりにし、永遠に割り切れない底なし沼に足を踏み入れたような目眩と認知的眩暈を感じる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="194" cy="832" r="2.1" fill="#59747c" opacity=".13"/><circle cx="331" cy="97" r="1.2" fill="#59747c" opacity=".13"/><circle cx="468" cy="162" r="1.2" fill="#59747c" opacity=".13"/><circle cx="605" cy="227" r="1.2" fill="#59747c" opacity=".13"/><circle cx="742" cy="292" r="1.2" fill="#59747c" opacity=".13"/><circle cx="879" cy="357" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1016" cy="422" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1153" cy="487" r="1.2" fill="#59747c" opacity=".13"/><circle cx="170" cy="552" r="1.2" fill="#59747c" opacity=".13"/><circle cx="307" cy="617" r="1.2" fill="#59747c" opacity=".13"/><circle cx="444" cy="682" r="2.1" fill="#59747c" opacity=".13"/><circle cx="581" cy="747" r="1.2" fill="#59747c" opacity=".13"/><circle cx="718" cy="812" r="1.2" fill="#59747c" opacity=".13"/><circle cx="855" cy="77" r="1.2" fill="#59747c" opacity=".13"/><circle cx="992" cy="142" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1129" cy="207" r="2.1" fill="#59747c" opacity=".13"/><circle cx="146" cy="272" r="1.2" fill="#59747c" opacity=".13"/><circle cx="283" cy="337" r="1.2" fill="#59747c" opacity=".13"/><circle cx="420" cy="402" r="1.2" fill="#59747c" opacity=".13"/><circle cx="557" cy="467" r="1.2" fill="#59747c" opacity=".13"/><circle cx="694" cy="532" r="2.1" fill="#59747c" opacity=".13"/><circle cx="831" cy="597" r="1.2" fill="#59747c" opacity=".13"/><circle cx="968" cy="662" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1105" cy="727" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM7-005</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 07</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / STUDY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">1/7</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="608" cy="712" rx="360" ry="47" fill="#9dbbc2" opacity=".62"/>
+    <path d="M248 225q184-52 361 25v432q-176-74-361-20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250q178-75 358-25v437q-185-53-358 20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250v432" stroke="#bfdde3" stroke-width="4"/>
+    <path d="M292 322q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 381q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 440q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 499q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 558q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/>
+    <text x="424" y="480" text-anchor="middle" fill="#4c7f90" font-size="100" font-family="serif">7</text>
+    <path d="M359 533h131" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="491" cy="533" r="11" fill="#6a9eac"/>
+    <path d="M780 337v266m-12-14 12 14 12-14" fill="none" stroke="#4c7f90" stroke-width="5"/><text x="753" y="644" fill="#4c7f90" font-size="24" font-family="monospace">?</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 07 — 09</text>
+</svg>

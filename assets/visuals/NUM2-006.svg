@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM2-006 — 偶数素数「2」の生成イラスト</title>
+  <desc id="desc">図版メモ：数学の学習において「素数は奇数ばかりなのに、なぜ『2』だけが偶数で素数なのか」という定義の孤立性に直面し、均整のとれた分類ルールが破綻するような居心地の悪さや違和感を覚える。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="956" cy="718" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1093" cy="745" r="1.2" fill="#59747c" opacity=".13"/><circle cx="110" cy="772" r="1.2" fill="#59747c" opacity=".13"/><circle cx="247" cy="799" r="1.2" fill="#59747c" opacity=".13"/><circle cx="384" cy="826" r="1.2" fill="#59747c" opacity=".13"/><circle cx="521" cy="53" r="2.1" fill="#59747c" opacity=".13"/><circle cx="658" cy="80" r="1.2" fill="#59747c" opacity=".13"/><circle cx="795" cy="107" r="1.2" fill="#59747c" opacity=".13"/><circle cx="932" cy="134" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1069" cy="161" r="1.2" fill="#59747c" opacity=".13"/><circle cx="86" cy="188" r="2.1" fill="#59747c" opacity=".13"/><circle cx="223" cy="215" r="1.2" fill="#59747c" opacity=".13"/><circle cx="360" cy="242" r="1.2" fill="#59747c" opacity=".13"/><circle cx="497" cy="269" r="1.2" fill="#59747c" opacity=".13"/><circle cx="634" cy="296" r="1.2" fill="#59747c" opacity=".13"/><circle cx="771" cy="323" r="2.1" fill="#59747c" opacity=".13"/><circle cx="908" cy="350" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1045" cy="377" r="1.2" fill="#59747c" opacity=".13"/><circle cx="62" cy="404" r="1.2" fill="#59747c" opacity=".13"/><circle cx="199" cy="431" r="1.2" fill="#59747c" opacity=".13"/><circle cx="336" cy="458" r="2.1" fill="#59747c" opacity=".13"/><circle cx="473" cy="485" r="1.2" fill="#59747c" opacity=".13"/><circle cx="610" cy="512" r="1.2" fill="#59747c" opacity=".13"/><circle cx="747" cy="539" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM2-006</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 02</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / STUDY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">偶数素数「2」</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="608" cy="712" rx="360" ry="47" fill="#9dbbc2" opacity=".62"/>
+    <path d="M248 225q184-52 361 25v432q-176-74-361-20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250q178-75 358-25v437q-185-53-358 20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250v432" stroke="#bfdde3" stroke-width="4"/>
+    <path d="M292 322q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 381q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 440q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 499q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 558q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/>
+    <text x="424" y="480" text-anchor="middle" fill="#4c7f90" font-size="100" font-family="serif">2</text>
+    <path d="M359 533h131" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="491" cy="533" r="11" fill="#6a9eac"/>
+    <path d="M780 337v266m-12-14 12 14 12-14" fill="none" stroke="#4c7f90" stroke-width="5"/><text x="753" y="644" fill="#4c7f90" font-size="24" font-family="monospace">?</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 02 — 09</text>
+</svg>

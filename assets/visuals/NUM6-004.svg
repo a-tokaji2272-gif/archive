@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM6-004 — 6人掛けテーブルの生成イラスト</title>
+  <desc id="desc">図版メモ：会食で「6人席」に座ると、全員でひとつの話題を共有することが困難になり、左右の小グループの会話のどちらにも入れず孤立する「エアポケット」への不安を感じる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="126" cy="788" r="2.1" fill="#59747c" opacity=".13"/><circle cx="263" cy="305" r="1.2" fill="#59747c" opacity=".13"/><circle cx="400" cy="622" r="1.2" fill="#59747c" opacity=".13"/><circle cx="537" cy="139" r="1.2" fill="#59747c" opacity=".13"/><circle cx="674" cy="456" r="1.2" fill="#59747c" opacity=".13"/><circle cx="811" cy="773" r="2.1" fill="#59747c" opacity=".13"/><circle cx="948" cy="290" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1085" cy="607" r="1.2" fill="#59747c" opacity=".13"/><circle cx="102" cy="124" r="1.2" fill="#59747c" opacity=".13"/><circle cx="239" cy="441" r="1.2" fill="#59747c" opacity=".13"/><circle cx="376" cy="758" r="2.1" fill="#59747c" opacity=".13"/><circle cx="513" cy="275" r="1.2" fill="#59747c" opacity=".13"/><circle cx="650" cy="592" r="1.2" fill="#59747c" opacity=".13"/><circle cx="787" cy="109" r="1.2" fill="#59747c" opacity=".13"/><circle cx="924" cy="426" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1061" cy="743" r="2.1" fill="#59747c" opacity=".13"/><circle cx="78" cy="260" r="1.2" fill="#59747c" opacity=".13"/><circle cx="215" cy="577" r="1.2" fill="#59747c" opacity=".13"/><circle cx="352" cy="94" r="1.2" fill="#59747c" opacity=".13"/><circle cx="489" cy="411" r="1.2" fill="#59747c" opacity=".13"/><circle cx="626" cy="728" r="2.1" fill="#59747c" opacity=".13"/><circle cx="763" cy="245" r="1.2" fill="#59747c" opacity=".13"/><circle cx="900" cy="562" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1037" cy="79" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM6-004</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 06</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / VOICES</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">6人掛けテーブル</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="714" rx="356" ry="44" fill="#9dbbc2" opacity=".6"/>
+    <path d="M298 211h473q37 0 37 37v168q0 38-37 38H590l-83 71 20-71H298q-37 0-37-38V248q0-37 37-37z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M516 464h350q35 0 35 36v111q0 35-35 35H710l-61 52 14-52H516q-35 0-35-35V500q0-36 35-36z" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M328 289h378m-378 37h291m-291 37h333" stroke="#bfdde3" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="372" cy="511" r="24" fill="#6a9eac"/><circle cx="436" cy="511" r="24" fill="#4c7f90" opacity=".68"/>
+    <path d="M533 535h287m-287 31h220" stroke="#bfdde3" stroke-width="8" stroke-linecap="round"/>
+    <text x="894" y="250" fill="#4c7f90" font-size="95" font-family="serif">6</text><path d="M889 274h97" stroke="#4c7f90" stroke-width="2"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 06 — 09</text>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM2-008 — 既読2の生成イラスト</title>
+  <desc id="desc">図版メモ：複数人のLINEグループで投稿後、数字の「2」だけ既読が付いて返信が来ない状態は、「2人が陰で口裏を合わせているのではないか」「無視されているのではないか」という被害妄想的恐怖を喚起する。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="766" cy="148" r="2.1" fill="#59747c" opacity=".13"/><circle cx="903" cy="785" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1040" cy="622" r="1.2" fill="#59747c" opacity=".13"/><circle cx="57" cy="459" r="1.2" fill="#59747c" opacity=".13"/><circle cx="194" cy="296" r="1.2" fill="#59747c" opacity=".13"/><circle cx="331" cy="133" r="2.1" fill="#59747c" opacity=".13"/><circle cx="468" cy="770" r="1.2" fill="#59747c" opacity=".13"/><circle cx="605" cy="607" r="1.2" fill="#59747c" opacity=".13"/><circle cx="742" cy="444" r="1.2" fill="#59747c" opacity=".13"/><circle cx="879" cy="281" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1016" cy="118" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1153" cy="755" r="1.2" fill="#59747c" opacity=".13"/><circle cx="170" cy="592" r="1.2" fill="#59747c" opacity=".13"/><circle cx="307" cy="429" r="1.2" fill="#59747c" opacity=".13"/><circle cx="444" cy="266" r="1.2" fill="#59747c" opacity=".13"/><circle cx="581" cy="103" r="2.1" fill="#59747c" opacity=".13"/><circle cx="718" cy="740" r="1.2" fill="#59747c" opacity=".13"/><circle cx="855" cy="577" r="1.2" fill="#59747c" opacity=".13"/><circle cx="992" cy="414" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1129" cy="251" r="1.2" fill="#59747c" opacity=".13"/><circle cx="146" cy="88" r="2.1" fill="#59747c" opacity=".13"/><circle cx="283" cy="725" r="1.2" fill="#59747c" opacity=".13"/><circle cx="420" cy="562" r="1.2" fill="#59747c" opacity=".13"/><circle cx="557" cy="399" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM2-008</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 02</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / VOICES</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">既読2</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="714" rx="356" ry="44" fill="#9dbbc2" opacity=".6"/>
+    <path d="M298 211h473q37 0 37 37v168q0 38-37 38H590l-83 71 20-71H298q-37 0-37-38V248q0-37 37-37z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M516 464h350q35 0 35 36v111q0 35-35 35H710l-61 52 14-52H516q-35 0-35-35V500q0-36 35-36z" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M328 289h378m-378 37h291m-291 37h333" stroke="#bfdde3" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="372" cy="511" r="24" fill="#6a9eac"/><circle cx="436" cy="511" r="24" fill="#4c7f90" opacity=".68"/>
+    <path d="M533 535h287m-287 31h220" stroke="#bfdde3" stroke-width="8" stroke-linecap="round"/>
+    <text x="894" y="250" fill="#4c7f90" font-size="95" font-family="serif">2</text><path d="M889 274h97" stroke="#4c7f90" stroke-width="2"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 02 — 09</text>
+</svg>

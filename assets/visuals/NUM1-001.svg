@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM1-001 — 一の生成イラスト</title>
+  <desc id="desc">図版メモ：食卓でご飯茶碗に箸を1本（または垂直に一膳）突き立てる行為は、葬儀における死者の枕元に供える「一膳飯（枕飯）」を直連想させ、「死」「別れ」「不吉」の強い忌避感情やタブー視を引き起こす。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="576" cy="698" r="2.1" fill="#59747c" opacity=".13"/><circle cx="713" cy="185" r="1.2" fill="#59747c" opacity=".13"/><circle cx="850" cy="472" r="1.2" fill="#59747c" opacity=".13"/><circle cx="987" cy="759" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1124" cy="246" r="1.2" fill="#59747c" opacity=".13"/><circle cx="141" cy="533" r="2.1" fill="#59747c" opacity=".13"/><circle cx="278" cy="820" r="1.2" fill="#59747c" opacity=".13"/><circle cx="415" cy="307" r="1.2" fill="#59747c" opacity=".13"/><circle cx="552" cy="594" r="1.2" fill="#59747c" opacity=".13"/><circle cx="689" cy="81" r="1.2" fill="#59747c" opacity=".13"/><circle cx="826" cy="368" r="2.1" fill="#59747c" opacity=".13"/><circle cx="963" cy="655" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1100" cy="142" r="1.2" fill="#59747c" opacity=".13"/><circle cx="117" cy="429" r="1.2" fill="#59747c" opacity=".13"/><circle cx="254" cy="716" r="1.2" fill="#59747c" opacity=".13"/><circle cx="391" cy="203" r="2.1" fill="#59747c" opacity=".13"/><circle cx="528" cy="490" r="1.2" fill="#59747c" opacity=".13"/><circle cx="665" cy="777" r="1.2" fill="#59747c" opacity=".13"/><circle cx="802" cy="264" r="1.2" fill="#59747c" opacity=".13"/><circle cx="939" cy="551" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1076" cy="838" r="2.1" fill="#59747c" opacity=".13"/><circle cx="93" cy="325" r="1.2" fill="#59747c" opacity=".13"/><circle cx="230" cy="612" r="1.2" fill="#59747c" opacity=".13"/><circle cx="367" cy="99" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM1-001</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 01</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / MEAL</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">一</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="612" cy="685" rx="344" ry="74" fill="#9dbbc2" opacity=".63"/>
+    <path d="M340 492h544l-45 167q-10 39-53 39H436q-44 0-55-39z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <ellipse cx="612" cy="492" rx="272" ry="76" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <ellipse cx="612" cy="500" rx="229" ry="52" fill="#e2f1f4"/>
+    <g fill="#bfdde3"><circle cx="506" cy="501" r="5"/><circle cx="548" cy="481" r="6"/><circle cx="592" cy="507" r="5"/><circle cx="643" cy="483" r="6"/><circle cx="697" cy="509" r="5"/><circle cx="741" cy="488" r="5"/></g>
+    <path d="M620 244 686 526" stroke="#6a9eac" stroke-width="17" stroke-linecap="round"/><path d="M634 239 700 521" stroke="#6a9eac" stroke-width="5" stroke-linecap="round"/>
+    <path d="M892 315v286" stroke="#4c7f90" stroke-width="2" stroke-dasharray="7 11"/><circle cx="892" cy="292" r="18" fill="#6a9eac"/>
+    <text x="217" y="310" fill="#4c7f90" font-size="92" font-family="serif">1</text>
+    <path d="M257 326h136" stroke="#4c7f90" stroke-width="2" opacity=".55"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 01 — 09</text>
+</svg>

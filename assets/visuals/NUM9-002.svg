@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM9-002 — 九死に一生の生成イラスト</title>
+  <desc id="desc">図版メモ：事故や災害で「九死に一生を得た」体験談を聞いた際、奇跡的に助かった安堵よりも、9割の確率で死んでいたという現実の紙一重の恐ろしさに足がすくみ、生存者トラウマを想起する。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="865" cy="125" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1002" cy="221" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1139" cy="317" r="1.2" fill="#59747c" opacity=".13"/><circle cx="156" cy="413" r="1.2" fill="#59747c" opacity=".13"/><circle cx="293" cy="509" r="1.2" fill="#59747c" opacity=".13"/><circle cx="430" cy="605" r="2.1" fill="#59747c" opacity=".13"/><circle cx="567" cy="701" r="1.2" fill="#59747c" opacity=".13"/><circle cx="704" cy="797" r="1.2" fill="#59747c" opacity=".13"/><circle cx="841" cy="93" r="1.2" fill="#59747c" opacity=".13"/><circle cx="978" cy="189" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1115" cy="285" r="2.1" fill="#59747c" opacity=".13"/><circle cx="132" cy="381" r="1.2" fill="#59747c" opacity=".13"/><circle cx="269" cy="477" r="1.2" fill="#59747c" opacity=".13"/><circle cx="406" cy="573" r="1.2" fill="#59747c" opacity=".13"/><circle cx="543" cy="669" r="1.2" fill="#59747c" opacity=".13"/><circle cx="680" cy="765" r="2.1" fill="#59747c" opacity=".13"/><circle cx="817" cy="61" r="1.2" fill="#59747c" opacity=".13"/><circle cx="954" cy="157" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1091" cy="253" r="1.2" fill="#59747c" opacity=".13"/><circle cx="108" cy="349" r="1.2" fill="#59747c" opacity=".13"/><circle cx="245" cy="445" r="2.1" fill="#59747c" opacity=".13"/><circle cx="382" cy="541" r="1.2" fill="#59747c" opacity=".13"/><circle cx="519" cy="637" r="1.2" fill="#59747c" opacity=".13"/><circle cx="656" cy="733" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM9-002</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 09</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / ARCHIVE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">九死に一生</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="713" rx="360" ry="48" fill="#9dbbc2" opacity=".61"/>
+    <rect x="337" y="233" width="459" height="432" rx="9" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5" transform="rotate(-7 337 233)"/>
+    <rect x="405" y="205" width="459" height="432" rx="9" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5" transform="rotate(3 405 205)"/>
+    <path d="M467 310h319m-319 43h241m-241 43h285" stroke="#bfdde3" stroke-width="6" stroke-linecap="round"/>
+    <text x="630" y="526" text-anchor="middle" fill="#4c7f90" font-size="157" font-family="serif">9</text>
+    <path d="M505 567h251" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="763" cy="567" r="12" fill="#6a9eac"/>
+    <path d="M257 282v270m-15-15 15 15 15-15" fill="none" stroke="#4c7f90" stroke-width="4"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 09 — 09</text>
+</svg>

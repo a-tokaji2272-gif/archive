@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM3-003 — 3人掛け真ん中席の生成イラスト</title>
+  <desc id="desc">図版メモ：飛行機や新幹線の3人掛け座席で真ん中に座ると、左右の見知らぬ乗客に挟まれて身動きが取れず、トイレにも立ちにくいという極度の拘束感・閉塞ストレスに晒される。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="508" cy="494" r="2.1" fill="#59747c" opacity=".13"/><circle cx="645" cy="713" r="1.2" fill="#59747c" opacity=".13"/><circle cx="782" cy="132" r="1.2" fill="#59747c" opacity=".13"/><circle cx="919" cy="351" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1056" cy="570" r="1.2" fill="#59747c" opacity=".13"/><circle cx="73" cy="789" r="2.1" fill="#59747c" opacity=".13"/><circle cx="210" cy="208" r="1.2" fill="#59747c" opacity=".13"/><circle cx="347" cy="427" r="1.2" fill="#59747c" opacity=".13"/><circle cx="484" cy="646" r="1.2" fill="#59747c" opacity=".13"/><circle cx="621" cy="65" r="1.2" fill="#59747c" opacity=".13"/><circle cx="758" cy="284" r="2.1" fill="#59747c" opacity=".13"/><circle cx="895" cy="503" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1032" cy="722" r="1.2" fill="#59747c" opacity=".13"/><circle cx="49" cy="141" r="1.2" fill="#59747c" opacity=".13"/><circle cx="186" cy="360" r="1.2" fill="#59747c" opacity=".13"/><circle cx="323" cy="579" r="2.1" fill="#59747c" opacity=".13"/><circle cx="460" cy="798" r="1.2" fill="#59747c" opacity=".13"/><circle cx="597" cy="217" r="1.2" fill="#59747c" opacity=".13"/><circle cx="734" cy="436" r="1.2" fill="#59747c" opacity=".13"/><circle cx="871" cy="655" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1008" cy="74" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1145" cy="293" r="1.2" fill="#59747c" opacity=".13"/><circle cx="162" cy="512" r="1.2" fill="#59747c" opacity=".13"/><circle cx="299" cy="731" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM3-003</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 03</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / ARCHIVE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">3人掛け真ん中席</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="713" rx="360" ry="48" fill="#9dbbc2" opacity=".61"/>
+    <rect x="337" y="233" width="459" height="432" rx="9" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5" transform="rotate(-7 337 233)"/>
+    <rect x="405" y="205" width="459" height="432" rx="9" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5" transform="rotate(3 405 205)"/>
+    <path d="M467 310h319m-319 43h241m-241 43h285" stroke="#bfdde3" stroke-width="6" stroke-linecap="round"/>
+    <text x="630" y="526" text-anchor="middle" fill="#4c7f90" font-size="157" font-family="serif">3</text>
+    <path d="M505 567h251" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="763" cy="567" r="12" fill="#6a9eac"/>
+    <path d="M257 282v270m-15-15 15 15 15-15" fill="none" stroke="#4c7f90" stroke-width="4"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 03 — 09</text>
+</svg>

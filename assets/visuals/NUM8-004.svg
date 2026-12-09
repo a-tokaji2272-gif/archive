@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM8-004 — 8の字ループの生成イラスト</title>
+  <desc id="desc">図版メモ：高速道路の複雑なジャンクションや堂々巡りの思考で「8の字ループ」に迷い込んだ際、どれだけ進んでも同じ場所へ戻ってしまう絶望感と、永遠に抜け出せない拘束恐怖を覚える。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="904" cy="82" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1041" cy="697" r="1.2" fill="#59747c" opacity=".13"/><circle cx="58" cy="512" r="1.2" fill="#59747c" opacity=".13"/><circle cx="195" cy="327" r="1.2" fill="#59747c" opacity=".13"/><circle cx="332" cy="142" r="1.2" fill="#59747c" opacity=".13"/><circle cx="469" cy="757" r="2.1" fill="#59747c" opacity=".13"/><circle cx="606" cy="572" r="1.2" fill="#59747c" opacity=".13"/><circle cx="743" cy="387" r="1.2" fill="#59747c" opacity=".13"/><circle cx="880" cy="202" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1017" cy="817" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1154" cy="632" r="2.1" fill="#59747c" opacity=".13"/><circle cx="171" cy="447" r="1.2" fill="#59747c" opacity=".13"/><circle cx="308" cy="262" r="1.2" fill="#59747c" opacity=".13"/><circle cx="445" cy="77" r="1.2" fill="#59747c" opacity=".13"/><circle cx="582" cy="692" r="1.2" fill="#59747c" opacity=".13"/><circle cx="719" cy="507" r="2.1" fill="#59747c" opacity=".13"/><circle cx="856" cy="322" r="1.2" fill="#59747c" opacity=".13"/><circle cx="993" cy="137" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1130" cy="752" r="1.2" fill="#59747c" opacity=".13"/><circle cx="147" cy="567" r="1.2" fill="#59747c" opacity=".13"/><circle cx="284" cy="382" r="2.1" fill="#59747c" opacity=".13"/><circle cx="421" cy="197" r="1.2" fill="#59747c" opacity=".13"/><circle cx="558" cy="812" r="1.2" fill="#59747c" opacity=".13"/><circle cx="695" cy="627" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM8-004</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 08</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / ARCHIVE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">8の字ループ</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="713" rx="360" ry="48" fill="#9dbbc2" opacity=".61"/>
+    <rect x="337" y="233" width="459" height="432" rx="9" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5" transform="rotate(-7 337 233)"/>
+    <rect x="405" y="205" width="459" height="432" rx="9" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5" transform="rotate(3 405 205)"/>
+    <path d="M467 310h319m-319 43h241m-241 43h285" stroke="#bfdde3" stroke-width="6" stroke-linecap="round"/>
+    <text x="630" y="526" text-anchor="middle" fill="#4c7f90" font-size="157" font-family="serif">8</text>
+    <path d="M505 567h251" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="763" cy="567" r="12" fill="#6a9eac"/>
+    <path d="M257 282v270m-15-15 15 15 15-15" fill="none" stroke="#4c7f90" stroke-width="4"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 08 — 09</text>
+</svg>

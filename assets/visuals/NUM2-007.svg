@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM2-007 — サシの生成イラスト</title>
+  <desc id="desc">図版メモ：SNSのDMや対面での「2人きり（サシ）」の場面では、会話が途切れた際の気まずさを誰にもフォローしてもらえず、「相手を退屈させているのではないか」という強迫観念に苛まれる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="975" cy="775" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1112" cy="821" r="1.2" fill="#59747c" opacity=".13"/><circle cx="129" cy="67" r="1.2" fill="#59747c" opacity=".13"/><circle cx="266" cy="113" r="1.2" fill="#59747c" opacity=".13"/><circle cx="403" cy="159" r="1.2" fill="#59747c" opacity=".13"/><circle cx="540" cy="205" r="2.1" fill="#59747c" opacity=".13"/><circle cx="677" cy="251" r="1.2" fill="#59747c" opacity=".13"/><circle cx="814" cy="297" r="1.2" fill="#59747c" opacity=".13"/><circle cx="951" cy="343" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1088" cy="389" r="1.2" fill="#59747c" opacity=".13"/><circle cx="105" cy="435" r="2.1" fill="#59747c" opacity=".13"/><circle cx="242" cy="481" r="1.2" fill="#59747c" opacity=".13"/><circle cx="379" cy="527" r="1.2" fill="#59747c" opacity=".13"/><circle cx="516" cy="573" r="1.2" fill="#59747c" opacity=".13"/><circle cx="653" cy="619" r="1.2" fill="#59747c" opacity=".13"/><circle cx="790" cy="665" r="2.1" fill="#59747c" opacity=".13"/><circle cx="927" cy="711" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1064" cy="757" r="1.2" fill="#59747c" opacity=".13"/><circle cx="81" cy="803" r="1.2" fill="#59747c" opacity=".13"/><circle cx="218" cy="849" r="1.2" fill="#59747c" opacity=".13"/><circle cx="355" cy="95" r="2.1" fill="#59747c" opacity=".13"/><circle cx="492" cy="141" r="1.2" fill="#59747c" opacity=".13"/><circle cx="629" cy="187" r="1.2" fill="#59747c" opacity=".13"/><circle cx="766" cy="233" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM2-007</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 02</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / PRICE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">サシ</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="619" cy="712" rx="355" ry="50" fill="#9dbbc2" opacity=".62"/>
+    <path d="M350 238h425l159 197-371 338-213-216z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="733" cy="330" r="20" fill="#e2f1f4" stroke="#1b2b31" stroke-width="4"/>
+    <path d="M401 488h427" stroke="#9dbbc2" stroke-width="3"/>
+    <text x="577" y="449" text-anchor="middle" fill="#4c7f90" font-size="160" font-family="serif">2</text>
+    <text x="580" y="542" text-anchor="middle" fill="#59747c" font-size="24" font-family="monospace">PRICE / VALUE</text>
+    <path d="M465 590h251" stroke="#6a9eac" stroke-width="9" stroke-linecap="round"/><circle cx="739" cy="590" r="13" fill="#6a9eac"/>
+    <path d="M246 316v221M246 316h75M246 537h75" fill="none" stroke="#4c7f90" stroke-width="3"/><text x="230" y="626" fill="#4c7f90" font-size="36" font-family="monospace">01</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 02 — 09</text>
+</svg>

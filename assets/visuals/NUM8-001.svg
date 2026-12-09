@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM8-001 — 八方塞がりの生成イラスト</title>
+  <desc id="desc">図版メモ：厄年や運勢で「八方塞がりの年」と告げられた際、引越し・転職・新規事業などあらゆる行動が裏目に出るという強迫観念に囚われ、身動きが取れなくなる。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="999" cy="367" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1136" cy="277" r="1.2" fill="#59747c" opacity=".13"/><circle cx="153" cy="187" r="1.2" fill="#59747c" opacity=".13"/><circle cx="290" cy="97" r="1.2" fill="#59747c" opacity=".13"/><circle cx="427" cy="807" r="1.2" fill="#59747c" opacity=".13"/><circle cx="564" cy="717" r="2.1" fill="#59747c" opacity=".13"/><circle cx="701" cy="627" r="1.2" fill="#59747c" opacity=".13"/><circle cx="838" cy="537" r="1.2" fill="#59747c" opacity=".13"/><circle cx="975" cy="447" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1112" cy="357" r="1.2" fill="#59747c" opacity=".13"/><circle cx="129" cy="267" r="2.1" fill="#59747c" opacity=".13"/><circle cx="266" cy="177" r="1.2" fill="#59747c" opacity=".13"/><circle cx="403" cy="87" r="1.2" fill="#59747c" opacity=".13"/><circle cx="540" cy="797" r="1.2" fill="#59747c" opacity=".13"/><circle cx="677" cy="707" r="1.2" fill="#59747c" opacity=".13"/><circle cx="814" cy="617" r="2.1" fill="#59747c" opacity=".13"/><circle cx="951" cy="527" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1088" cy="437" r="1.2" fill="#59747c" opacity=".13"/><circle cx="105" cy="347" r="1.2" fill="#59747c" opacity=".13"/><circle cx="242" cy="257" r="1.2" fill="#59747c" opacity=".13"/><circle cx="379" cy="167" r="2.1" fill="#59747c" opacity=".13"/><circle cx="516" cy="77" r="1.2" fill="#59747c" opacity=".13"/><circle cx="653" cy="787" r="1.2" fill="#59747c" opacity=".13"/><circle cx="790" cy="697" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM8-001</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 08</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / ARCHIVE</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">八方塞がり</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="609" cy="713" rx="360" ry="48" fill="#9dbbc2" opacity=".61"/>
+    <rect x="337" y="233" width="459" height="432" rx="9" fill="#cfe7ec" stroke="#1b2b31" stroke-width="5" transform="rotate(-7 337 233)"/>
+    <rect x="405" y="205" width="459" height="432" rx="9" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5" transform="rotate(3 405 205)"/>
+    <path d="M467 310h319m-319 43h241m-241 43h285" stroke="#bfdde3" stroke-width="6" stroke-linecap="round"/>
+    <text x="630" y="526" text-anchor="middle" fill="#4c7f90" font-size="157" font-family="serif">8</text>
+    <path d="M505 567h251" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="763" cy="567" r="12" fill="#6a9eac"/>
+    <path d="M257 282v270m-15-15 15 15 15-15" fill="none" stroke="#4c7f90" stroke-width="4"/></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 08 — 09</text>
+</svg>

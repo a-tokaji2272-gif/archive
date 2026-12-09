@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM8-006 — 8方向の視線の生成イラスト</title>
+  <desc id="desc">図版メモ：職場やコミュニティで「八方美人」と陰口を叩かれる恐怖と、誰か1人に同調すれば別の誰かに敵視される板挟み状況の中で、全方位へ気を遣いすぎて精神崩壊寸前の疲弊に陥る。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="942" cy="196" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1079" cy="849" r="1.2" fill="#59747c" opacity=".13"/><circle cx="96" cy="702" r="1.2" fill="#59747c" opacity=".13"/><circle cx="233" cy="555" r="1.2" fill="#59747c" opacity=".13"/><circle cx="370" cy="408" r="1.2" fill="#59747c" opacity=".13"/><circle cx="507" cy="261" r="2.1" fill="#59747c" opacity=".13"/><circle cx="644" cy="114" r="1.2" fill="#59747c" opacity=".13"/><circle cx="781" cy="767" r="1.2" fill="#59747c" opacity=".13"/><circle cx="918" cy="620" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1055" cy="473" r="1.2" fill="#59747c" opacity=".13"/><circle cx="72" cy="326" r="2.1" fill="#59747c" opacity=".13"/><circle cx="209" cy="179" r="1.2" fill="#59747c" opacity=".13"/><circle cx="346" cy="832" r="1.2" fill="#59747c" opacity=".13"/><circle cx="483" cy="685" r="1.2" fill="#59747c" opacity=".13"/><circle cx="620" cy="538" r="1.2" fill="#59747c" opacity=".13"/><circle cx="757" cy="391" r="2.1" fill="#59747c" opacity=".13"/><circle cx="894" cy="244" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1031" cy="97" r="1.2" fill="#59747c" opacity=".13"/><circle cx="48" cy="750" r="1.2" fill="#59747c" opacity=".13"/><circle cx="185" cy="603" r="1.2" fill="#59747c" opacity=".13"/><circle cx="322" cy="456" r="2.1" fill="#59747c" opacity=".13"/><circle cx="459" cy="309" r="1.2" fill="#59747c" opacity=".13"/><circle cx="596" cy="162" r="1.2" fill="#59747c" opacity=".13"/><circle cx="733" cy="815" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM8-006</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 08</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / STUDY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">8方向の視線</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="608" cy="712" rx="360" ry="47" fill="#9dbbc2" opacity=".62"/>
+    <path d="M248 225q184-52 361 25v432q-176-74-361-20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250q178-75 358-25v437q-185-53-358 20z" fill="#e2f1f4" stroke="#1b2b31" stroke-width="5"/>
+    <path d="M609 250v432" stroke="#bfdde3" stroke-width="4"/>
+    <path d="M292 322q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 381q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 440q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 499q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/><path d="M292 558q130-24 256 20m120-20q120-42 249-19" stroke="#bfdde3" stroke-width="3" fill="none"/>
+    <text x="424" y="480" text-anchor="middle" fill="#4c7f90" font-size="100" font-family="serif">8</text>
+    <path d="M359 533h131" stroke="#6a9eac" stroke-width="8" stroke-linecap="round"/><circle cx="491" cy="533" r="11" fill="#6a9eac"/>
+    <path d="M780 337v266m-12-14 12 14 12-14" fill="none" stroke="#4c7f90" stroke-width="5"/><text x="753" y="644" fill="#4c7f90" font-size="24" font-family="monospace">?</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 08 — 09</text>
+</svg>

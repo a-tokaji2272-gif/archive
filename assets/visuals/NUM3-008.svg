@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NUM3-008 — 残り3%の生成イラスト</title>
+  <desc id="desc">図版メモ：外出先で充電器がない状況で「残り3%」の表示を見ると、地図や決済が突然使えなくなるデジタル難民化の恐怖が最高潮に達し、画面を見る指先が震えるようなパニックに陥る。</desc>
+  <defs>
+    <pattern id="paper" width="1200" height="900" patternUnits="userSpaceOnUse"><circle cx="413" cy="209" r="2.1" fill="#59747c" opacity=".13"/><circle cx="550" cy="333" r="1.2" fill="#59747c" opacity=".13"/><circle cx="687" cy="457" r="1.2" fill="#59747c" opacity=".13"/><circle cx="824" cy="581" r="1.2" fill="#59747c" opacity=".13"/><circle cx="961" cy="705" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1098" cy="829" r="2.1" fill="#59747c" opacity=".13"/><circle cx="115" cy="153" r="1.2" fill="#59747c" opacity=".13"/><circle cx="252" cy="277" r="1.2" fill="#59747c" opacity=".13"/><circle cx="389" cy="401" r="1.2" fill="#59747c" opacity=".13"/><circle cx="526" cy="525" r="1.2" fill="#59747c" opacity=".13"/><circle cx="663" cy="649" r="2.1" fill="#59747c" opacity=".13"/><circle cx="800" cy="773" r="1.2" fill="#59747c" opacity=".13"/><circle cx="937" cy="97" r="1.2" fill="#59747c" opacity=".13"/><circle cx="1074" cy="221" r="1.2" fill="#59747c" opacity=".13"/><circle cx="91" cy="345" r="1.2" fill="#59747c" opacity=".13"/><circle cx="228" cy="469" r="2.1" fill="#59747c" opacity=".13"/><circle cx="365" cy="593" r="1.2" fill="#59747c" opacity=".13"/><circle cx="502" cy="717" r="1.2" fill="#59747c" opacity=".13"/><circle cx="639" cy="841" r="1.2" fill="#59747c" opacity=".13"/><circle cx="776" cy="165" r="1.2" fill="#59747c" opacity=".13"/><circle cx="913" cy="289" r="2.1" fill="#59747c" opacity=".13"/><circle cx="1050" cy="413" r="1.2" fill="#59747c" opacity=".13"/><circle cx="67" cy="537" r="1.2" fill="#59747c" opacity=".13"/><circle cx="204" cy="661" r="1.2" fill="#59747c" opacity=".13"/></pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f1f4"/><stop offset="1" stop-color="#cfe7ec"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wash)"/>
+  <path d="M0 733Q245 684 452 730t405-3q176-36 343 9v164H0z" fill="#cfe7ec" opacity=".72"/>
+  <path d="M0 174H1200" stroke="#9dbbc2" stroke-width="2"/>
+  <text x="60" y="112" fill="#4c7f90" font-family="monospace" font-size="23" letter-spacing="5">FIELD NOTE  /  NUM3-008</text>
+  <text x="1138" y="112" text-anchor="end" fill="#59747c" font-family="monospace" font-size="17" letter-spacing="4">STUDY 03</text>
+  <text x="62" y="720" fill="#59747c" font-family="monospace" font-size="14" letter-spacing="3">SPECIMEN / BATTERY</text>
+  <text x="62" y="755" fill="#1b2b31" font-family="sans-serif" font-size="27" letter-spacing="1">残り3%</text>
+  <path d="M62 768h186" stroke="#4c7f90" stroke-width="2" opacity=".55"/>
+  <g>
+    <ellipse cx="606" cy="700" rx="314" ry="50" fill="#9dbbc2" opacity=".65"/>
+    <rect x="407" y="188" width="395" height="535" rx="56" fill="#1b2b31"/>
+    <rect x="425" y="211" width="359" height="492" rx="39" fill="#cfe7ec"/>
+    <rect x="554" y="230" width="101" height="12" rx="6" fill="#59747c"/>
+    <rect x="516" y="334" width="176" height="90" rx="17" fill="none" stroke="#4c7f90" stroke-width="7"/><path d="M692 361h17v36h-17" fill="#4c7f90"/>
+    <rect x="529" y="347" width="45" height="64" rx="9" fill="#6a9eac"/>
+    <path d="M512 500h196" stroke="#bfdde3" stroke-width="2"/><circle cx="610" cy="610" r="22" fill="#bfdde3"/>
+    <text x="604" y="391" text-anchor="middle" fill="#eef8fa" font-size="38" font-family="monospace">3%</text>
+    <circle cx="850" cy="271" r="43" fill="#6a9eac"/><text x="850" y="282" text-anchor="middle" fill="#eef8fa" font-size="34" font-family="serif">!</text>
+    <path d="M304 236v386" stroke="#4c7f90" stroke-width="2" stroke-dasharray="6 12"/><text x="267" y="680" fill="#4c7f90" font-size="75" font-family="serif">3</text></g>
+  <rect width="1200" height="900" fill="url(#paper)" pointer-events="none"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#eef8fa" stroke-width="2" opacity=".7"/>
+  <path d="M61 806h145" stroke="#4c7f90" stroke-width="3"/><circle cx="216" cy="806" r="5" fill="#6a9eac"/>
+  <text x="1138" y="817" text-anchor="end" fill="#59747c" font-family="monospace" font-size="16" letter-spacing="3">ARCHIVE / 03 — 09</text>
+</svg>
